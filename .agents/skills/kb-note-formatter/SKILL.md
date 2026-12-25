@@ -36,7 +36,8 @@ The pattern is: `NN.kebab-case-topic-name.md`
 - Determine the correct **target folder** from the topic (OOP concept ->
   `Object Oriented Programming/`, LLD concept -> `Low Level Design/`,
   Java syntax -> `Java/`, everyday tech knowledge / fun learnings / general tech ->
-  `Tech Bytes/`). Ask the user if ambiguous.
+  `Tech Bytes/`, interview Q&A / prep -> `Interview Questions/`,
+  AI / ML / LLMs / GenAI -> `Artificial Intelligence/`). Ask the user if ambiguous.
 
 ### Document Structure (top to bottom)
 
@@ -129,6 +130,10 @@ The only exceptions allowed are:
      -> `Java/`
    - Everyday fun tech knowledge, quick learnings, and general tech notes
      -> `Tech Bytes/`
+   - Tech interview questions, Q&A guides, and prep checklists
+     -> `Interview Questions/`
+   - AI, Machine Learning, LLMs, RAG, Agents, and GenAI topics
+     -> `Artificial Intelligence/`
    - Ask the user if the topic could belong to multiple folders.
 3. Use `list_dir` to find the last file number in the target folder.
 4. Construct the filename: `(last_number + 1).kebab-case-topic.md`
